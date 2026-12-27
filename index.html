@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare flexible pricing plans for your next project.">
+  <title>Pricing Plans | Choose Your Plan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="pricing-section" aria-labelledby="pricing-title">
+      <p class="eyebrow">SIMPLE & TRANSPARENT PRICING</p>
+      <h1 id="pricing-title">Choose the perfect plan</h1>
+      <p class="intro">
+        Everything you need to work smarter and achieve more.
+      </p>
+
+      <div class="billing-toggle" aria-label="Choose billing period">
+        <button id="monthly" class="billing-button active"
+          type="button" aria-pressed="true">
+          Monthly
+        </button>
+        <button id="yearly" class="billing-button"
+          type="button" aria-pressed="false">
+          Yearly
+          <span class="save-badge">Save 20%</span>
+        </button>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="card">
+          <h2>Starter</h2>
+          <p class="plan-description">Great for getting started.</p>
+
+          <p class="price" data-monthly="199" data-yearly="1910">
+            <span class="currency">₹</span>199
+          </p>
+          <p class="unit">per month</p>
+
+          <a class="cta secondary-cta" href="#get-started">Get Started</a>
+
+          <p class="features-title">What's included</p>
+          <ul class="features">
+            <li>✓ Up to 3 projects</li>
+            <li>✓ Basic task management</li>
+            <li>✓ 5 GB cloud storage</li>
+            <li>✓ Email support</li>
+            <li>✓ Basic reports</li>
+          </ul>
+        </article>
+
+        <article class="card popular">
+          <div class="ribbon">MOST POPULAR</div>
+          <h2>Pro</h2>
+          <p class="plan-description">For growing teams and creators.</p>
+
+          <p class="price" data-monthly="499" data-yearly="4790">
+            <span class="currency">₹</span>499
+          </p>
+          <p class="unit">per month</p>
+
+          <a class="cta primary-cta" href="#get-started">Choose Pro</a>
+
+          <p class="features-title">Everything in Starter, plus</p>
+          <ul class="features">
+            <li>✓ Unlimited projects</li>
+            <li>✓ Advanced task management</li>
+            <li>✓ 50 GB cloud storage</li>
+            <li>✓ Priority support</li>
+            <li>✓ Advanced analytics</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Team</h2>
+          <p class="plan-description">Powerful tools for collaboration.</p>
+
+          <p class="price" data-monthly="999" data-yearly="9590">
+            <span class="currency">₹</span>999
+          </p>
+          <p class="unit">per month</p>
+
+          <a class="cta secondary-cta" href="#get-started">Choose Team</a>
+
+          <p class="features-title">Everything in Pro, plus</p>
+          <ul class="features">
+            <li>✓ Unlimited team members</li>
+            <li>✓ Team collaboration tools</li>
+            <li>✓ 200 GB cloud storage</li>
+            <li>✓ Dedicated support</li>
+            <li>✓ Custom team reports</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="footnote">
+        All prices are sample prices for this demonstration.
+      </p>
+    </section>
+  </main>
+
+  <footer id="get-started">
+    <p>Ready to get started? Choose a plan that works for you.</p>
+    <p class="footer-small">Responsive Product Pricing Cards · Project 03</p>
+  </footer>
+</body>
+</html>
